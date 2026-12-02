@@ -1,0 +1,249 @@
+[
+  {
+    "category": "courses",
+    "tag": "Course",
+    "title": "Introduction to Preventive Dentistry",
+    "description": "Learn the basic principles of dental and gum care, and how to provide patients with proper guidance.",
+    "meta": "6 weeks • Beginner",
+    "button": "View Details",
+    "enroll": true,
+    "img": "images/professional-education/image-01.jpg"
+  },
+  {
+    "category": "courses",
+    "tag": "Course",
+    "title": "Infection Control in Dental Practice",
+    "description": "Learn essential clinic hygiene, sterilization procedures, and important safety practices.",
+    "meta": "4 weeks • Intermediate",
+    "button": "View Details",
+    "enroll": true,
+    "img": "images/professional-education/image-02.jpg"
+  },
+  {
+    "category": "courses",
+    "tag": "Course",
+    "title": "Dental Anatomy and Tooth Morphology",
+    "description": "Learn about the structure of teeth, tooth identification, and the basic anatomy of the oral cavity.",
+    "meta": "5 weeks • Advanced",
+    "button": "View Details",
+    "enroll": true,
+    "img": "images/professional-education/image-03.jpg"
+  },
+  {
+    "category": "courses",
+    "tag": "Course",
+    "title": "Dental Practice Management and Patient Communication",
+    "description": "Develop skills in dental clinic organization, patient record management, appointment scheduling, and effective patient communication.",
+    "meta": "6 weeks • Professional",
+    "button": "View Details",
+    "enroll": true,
+    "img": "images/professional-education/image-04.jpg"
+  },
+  {
+    "category": "courses",
+    "tag": "Course",
+    "title": "Advanced Oral Surgery Techniques",
+    "description": "Master complex surgical extractions, impacted wisdom teeth management, and post-operative patient care protocols.",
+    "meta": "8 weeks • Advanced",
+    "button": "View Details",
+    "enroll": true,
+    "img": "images/professional-education/image-05.jpg"
+  },
+  {
+    "category": "courses",
+    "tag": "Course",
+    "title": "Pediatric Dentistry Fundamentals",
+    "description": "Learn behavior management, child-friendly treatment approaches, and preventive care for young patients.",
+    "meta": "5 weeks • Intermediate",
+    "button": "View Details",
+    "enroll": true,
+    "img": "images/professional-education/image-06.jpg"
+  },
+  {
+    "category": "documents",
+    "tag": "Help Document",
+    "title": "Dental Terminology Quick Reference",
+    "description": "Information about commonly used dental terms in daily life.",
+    "meta": "PDF • 3 pages",
+    "button": "Download",
+    "link": "downloadable-content/Dental-Terminology-Quick-Reference.pdf",
+    "enroll": false,
+    "img": "images/professional-education/image-07.jpg"
+  },
+  {
+    "category": "documents",
+    "tag": "Help Document",
+    "title": "Patient Record Keeping Guide",
+    "description": "Guidelines for properly recording and safely maintaining patient records.",
+    "meta": "PDF • 5 pages",
+    "button": "Download",
+    "link": "downloadable-content/Patient-Record-Keeping-Guide.pdf",
+    "enroll": false,
+    "img": "images/professional-education/image-08.jpg"
+  },
+  {
+   "category": "documents",
+    "tag": "Help Document",
+    "title": "Infection Control & Sterilization Protocol",
+    "description": "A quick guide to daily operatory cleaning, instrument sterilization steps, and PPE compliance to ensure patient and staff safety.",
+    "meta": "PDF • 7 pages",
+    "button": "Download",
+    "link": "downloadable-content/Infection-Control-Sterilization-Protocol.pdf",
+    "enroll": false,
+    "img": "images/professional-education/image-09.jpg"
+  },
+  {
+    "category": "documents",
+    "tag": "Help Document",
+    "title": "Emergency Dental Care Guidelines",
+    "description": "Learn how to handle common dental emergencies like toothaches, chipped teeth, and bleeding gums before reaching the clinic.",
+    "meta": "PDF • 5 pages",
+    "button": "Download",
+    "link": "downloadable-content/Emergency-Dental-Care-Guidelines.pdf",
+    "enroll": false,
+    "img": "images/professional-education/image-10.jpg"
+  },
+  {
+    "category": "documents",
+    "tag": "Help Document",
+    "title": "Radiology Safety & Interpretation Guide",
+    "description": "Best practices for taking dental X-rays, radiation safety protocols, and a beginner's guide to interpreting common dental radiographs.",
+    "meta": "PDF • 8 pages",
+    "button": "Download",
+    "link": "downloadable-content/Clinical_Skills_Checklist.pdf",
+    "enroll": false,
+    "img": "images/professional-education/image-11.jpg"
+  },
+  {
+    "category": "faculty",
+    "tag": "Faculty Resource",
+    "title": "Lecture Slides: Oral Anatomy",
+    "description": "Ready-to-teach slides with detailed diagrams and illustrations of tooth morphology and oral histology for classroom lectures.",
+    "meta": "PPT • 15 slides",
+    "button": "Download",
+    "link": "downloadable-content/Lecture_Slides_Oral_Anatomy.pptx",
+    "enroll": false,
+    "img": "images/professional-education/image-12.jpg"
+  },
+  {
+    "category": "faculty",
+    "tag": "Faculty Resource",
+    "title": "Assessment and Marking Rubric Pack",
+    "description": "Standardized templates and rubrics for evaluating student assignments, practical exams, and clinical performance fairly.",
+    "meta": "DOC • 5 templates",
+    "button": "Download",
+    "link": "downloadable-content/Assessment_and_Marking_Rubric_Pack.docx",
+    "enroll": false,
+    "img": "images/professional-education/image-13.jpg"
+  },
+  {
+    "category": "faculty",
+    "tag": "Faculty Resource",
+    "title": "Case Study Compilation: Periodontal Cases",
+    "description": "A collection of 3 real clinical cases with diagnosis, radiographs, and treatment plans for classroom discussion and critical thinking.",
+    "meta": "PPT • 9 slides",
+    "button": "Download",
+    "link": "downloadable-content/Case_Study_Compilation_Periodontal_Cases.pptx",
+    "enroll": false,
+    "img": "images/professional-education/image-14.jpg"
+  },
+  {
+    "category": "faculty",
+    "tag": "Faculty Resource",
+    "title": "Lab Manual: Dental Materials & Techniques",
+    "description": "Step-by-step practical guide for handling impression materials, cements, and composite restorations for lab sessions.",
+    "meta": "PDF • 13 pages",
+    "button": "Download",
+    "link": "downloadable-content/Dental_Lab_Manual_Dental_Materials_and_Techniques.pdf",
+    "enroll": false,
+    "img": "images/professional-education/image-15.jpg"
+  },
+  {
+    "category": "faculty",
+    "tag": "Faculty Resource",
+    "title": "Student Clinical Evaluation Form",
+    "description": "Standardized evaluation forms to assess students' clinical performance, professionalism, and technical skills during patient care.",
+    "meta": "DOC • 2 templates",
+    "button": "Download",
+    "link": "downloadable-content/Assessment_and_Marking_Rubric_Pack.docx",
+    "enroll": false,
+    "img": "images/professional-education/image-16.jpg"
+  },
+  {
+    "category": "students",
+    "tag": "Student Resource",
+    "title": "Exam Preparation Notes",
+    "description": "Concise summary notes and high-yield revision questions designed to help students prepare effectively for final examinations.",
+    "meta": "PDF • 17 pages",
+    "button": "Download",
+    "link": "downloadable-content/Exam_Preparation_Notes.pdf",
+    "enroll": false,
+    "img": "images/professional-education/image-17.jpg"
+  },
+  {
+    "category": "students",
+    "tag": "Student Resource",
+    "title": "Clinical Skills Checklist",
+    "description": "A comprehensive checklist to verify your readiness and required competencies before performing clinical procedures.",
+    "meta": "PDF • 4 pages",
+    "button": "Download",
+    "link": "downloadable-content/Clinical_Skills_Checklist.pdf",
+    "enroll": false,
+    "img": "images/professional-education/image-18.jpg"
+  },
+  {
+    "category": "students",
+    "tag": "Student Resource",
+    "title": "Patient Education & Home Care Guide",
+    "description": "A ready-to-use visual guide to educate patients on proper brushing techniques, flossing, and post-treatment care instructions for better oral hygiene.",
+    "meta": "PDF • 6 pages",
+    "button": "Download",
+    "link": "downloadable-content/Patient_Education_Home_Care_Guide.pdf",
+    "enroll": false,
+    "img": "images/professional-education/image-19.jpg"
+  },
+  {
+    "category": "students",
+    "tag": "Student Resource",
+    "title": "Internship Logbook & Case Journal",
+    "description": "A structured daily log template to record clinical procedures, patient cases, working hours, and learning reflections during your internship program.",
+    "meta": "DOC • 8 templates",
+    "button": "Download",
+    "link": "downloadable-content/Internship_Logbook_Case_Journal.docx",
+    "enroll": false,
+    "img": "images/professional-education/image-20.jpg"
+  },
+  {
+    "category": "cases",
+    "tag": "Case Study",
+    "title": "Case Study: Managing Gum Disease",
+    "description": "A complete clinical journey from diagnosis to treatment and follow-up of a patient with chronic periodontitis, including radiographs and care plan.",
+    "meta": "Reading time: 10 min",
+    "button": "Read Case",
+    "link": "downloadable-content/Case1_Managing_Gum_Disease.pdf",
+    "enroll": false,
+    "img": "images/professional-education/image-21.jpg"
+  },
+  {
+    "category": "cases",
+    "tag": "Case Study",
+    "title": "Case Study: Dental Anxiety in Children",
+    "description": "Practical strategies and behavioral techniques to manage fear and anxiety in pediatric patients to ensure a calm and successful dental visit.",
+    "meta": "Reading time: 8 min",
+    "button": "Read Case",
+    "link": "downloadable-content/Case2_Dental_Anxiety_in_Children.pdf",
+    "enroll": false,
+    "img": "images/professional-education/image-22.jpg"
+  },
+  {
+    "category": "cases",
+    "tag": "Case Study",
+    "title": "Case Study: Emergency Management of Avulsed Tooth",
+    "description": "Step-by-step emergency protocol for a 12-year-old patient with a knocked-out front tooth, focusing on re-implantation and long-term prognosis.",
+    "meta": "Reading time: 12 min",
+    "button": "Read Case",
+    "link": "downloadable-content/Case3_Emergency_Management_of_Avulsed_Tooth.pdf",
+    "enroll": false,
+    "img": "images/professional-education/image-23.jpg"
+  }
+]

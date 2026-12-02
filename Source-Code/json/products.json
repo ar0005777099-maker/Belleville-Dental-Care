@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "category": "Toothpaste",
+    "name": "Fresh Mint Toothpaste",
+    "desc": "Fresh mint flavour for everyday brushing.",
+    "price": 450,
+    "img": "images/products/toothpaste-01.jpg",
+    "rating": 4.5
+  },
+  {
+    "id": 2,
+    "category": "Toothpaste",
+    "name": "Sensitive Care Toothpaste",
+    "desc": "Toothpaste for a sensitive-teeth routine.",
+    "price": 620,
+    "img": "images/products/toothpaste-02.jpg",
+    "rating": 4.2
+  },
+  {
+    "id": 3,
+    "category": "Toothpaste",
+    "name": "Whitening Toothpaste",
+    "desc": "Toothpaste for everyday cleaning and whitening.",
+    "price": 550,
+    "img": "images/products/toothpaste-03.jpg",
+    "rating": 4.4
+  },
+  {
+    "id": 4,
+    "category": "Toothpaste",
+    "name": "Herbal Toothpaste",
+    "desc": "Herbal-style toothpaste for daily oral care.",
+    "price": 400,
+    "img": "images/products/toothpaste-04.jpg",
+    "rating": 4.1
+  },
+  {
+    "id": 5,
+    "category": "Toothpaste",
+    "name": "Charcoal Detox Toothpaste",
+    "desc": "Activated charcoal for deep cleaning and stain removal.",
+    "price": 680,
+    "img": "images/products/toothpaste-05.jpg",
+    "rating": 4.3
+  },
+  {
+    "id": 6,
+    "category": "Toothpaste",
+    "name": "Kids Bubblegum Toothpaste",
+    "desc": "Bubblegum-flavoured toothpaste for children.",
+    "price": 390,
+    "img": "images/products/toothpaste-06.jpg",
+    "rating": 4.6
+  },
+  {
+    "id": 7,
+    "category": "Toothpaste",
+    "name": "Total Care Toothpaste",
+    "desc": "Complete protection against cavities and gum issues.",
+    "price": 750,
+    "img": "images/products/toothpaste-07.jpg",
+    "rating": 4.7
+  },
+  {
+    "id": 8,
+    "category": "Toothpaste",
+    "name": "Natural Salt Toothpaste",
+    "desc": "Salt-based formula for gentle, natural cleaning.",
+    "price": 350,
+    "img": "images/products/toothpaste-08.jpg",
+    "rating": 4.0
+  },
+  {
+    "id": 9,
+    "category": "Toothbrush",
+    "name": "Soft Bristle Toothbrush",
+    "desc": "Soft bristles for comfortable brushing.",
+    "price": 280,
+    "img": "images/products/toothbrush-01.jpg",
+    "rating": 4.5
+  },
+  {
+    "id": 10,
+    "category": "Toothbrush",
+    "name": "Bamboo Toothbrush",
+    "desc": "Eco-friendly toothbrush with a bamboo handle.",
+    "price": 350,
+    "img": "images/products/toothbrush-02.jpg",
+    "rating": 4.2
+  },
+  {
+    "id": 11,
+    "category": "Toothbrush",
+    "name": "Medium Bristle Toothbrush",
+    "desc": "A toothbrush for a regular cleaning routine.",
+    "price": 300,
+    "img": "images/products/toothbrush-03.jpg",
+    "rating": 4.3
+  },
+  {
+    "id": 12,
+    "category": "Toothbrush",
+    "name": "Dental Travel Kit",
+    "desc": "Portable oral care essentials for travel.",
+    "price": 850,
+    "img": "images/products/toothbrush-04.jpg",
+    "rating": 4.4
+  },
+  {
+    "id": 13,
+    "category": "Toothbrush",
+    "name": "Orthodontic Toothbrush",
+    "desc": "Specially designed for braces and orthodontic care.",
+    "price": 450,
+    "img": "images/products/toothbrush-05.jpg",
+    "rating": 4.6
+  },
+  {
+    "id": 14,
+    "category": "Toothbrush",
+    "name": "Sensitive Gums Toothbrush",
+    "desc": "Extra-soft bristles for sensitive gums.",
+    "price": 380,
+    "img": "images/products/toothbrush-06.jpg",
+    "rating": 4.7
+  },
+  {
+    "id": 15,
+    "category": "Toothbrush",
+    "name": "Compact Head Toothbrush",
+    "desc": "Small head for hard-to-reach areas.",
+    "price": 250,
+    "img": "images/products/toothbrush-07.jpg",
+    "rating": 4.1
+  },
+  {
+    "id": 16,
+    "category": "Toothbrush",
+    "name": "Premium Charcoal Toothbrush",
+    "desc": "Charcoal-infused bristles for advanced cleaning.",
+    "price": 600,
+    "img": "images/products/toothbrush-08.jpg",
+    "rating": 4.5
+  },
+  {
+    "id": 17,
+    "category": "Kids",
+    "name": "Kids Soft Toothbrush",
+    "desc": "A small toothbrush designed for children.",
+    "price": 240,
+    "img": "images/products/kids-01.jpg",
+    "rating": 4.5
+  },
+  {
+    "id": 18,
+    "category": "Kids",
+    "name": "Kids Dental Care Kit",
+    "desc": "A complete dental care kit for children.",
+    "price": 750,
+    "img": "images/products/kids-02.jpg",
+    "rating": 4.8
+  },
+  {
+    "id": 19,
+    "category": "Kids",
+    "name": "Kids Flossers (50 pack)",
+    "desc": "Easy-to-use flossers for small hands.",
+    "price": 350,
+    "img": "images/products/kids-03.jpg",
+    "rating": 4.4
+  },
+  {
+    "id": 20,
+    "category": "Kids",
+    "name": "Kids Dinosaur Toothbrush",
+    "desc": "Fun dinosaur-themed toothbrush for kids.",
+    "price": 280,
+    "img": "images/products/kids-04.jpg",
+    "rating": 4.7
+  },
+  {
+    "id": 21,
+    "category": "Kids",
+    "name": "Kids Mint Toothpaste",
+    "desc": "Mild mint toothpaste safe for kids.",
+    "price": 420,
+    "img": "images/products/kids-05.webp",
+    "rating": 4.3
+  },
+  {
+    "id": 22,
+    "category": "Kids",
+    "name": "Kids Timer Toothbrush",
+    "desc": "Built-in timer to teach 2-minute brushing.",
+    "price": 550,
+    "img": "images/products/kids-06.jpg",
+    "rating": 4.6
+  },
+  {
+    "id": 23,
+    "category": "Kids",
+    "name": "Kids Oral Care Gift Set",
+    "desc": "A perfect gift set for healthy smiles.",
+    "price": 800,
+    "img": "images/products/kids-07.jpg",
+    "rating": 4.9
+  },
+  {
+    "id": 24,
+    "category": "Kids",
+    "name": "Kids Fluoride Rinse",
+    "desc": "Alcohol-free fluoride rinse for kids.",
+    "price": 650,
+    "img": "images/products/kids-08.jpg",
+    "rating": 4.2
+  },
+  {
+    "id": 25,
+    "category": "Electric",
+    "name": "Electric Toothbrush",
+    "desc": "Powered toothbrush for daily oral care.",
+    "price": 1200,
+    "img": "images/products/electric-01.jpg",
+    "rating": 4.7
+  },
+  {
+    "id": 26,
+    "category": "Electric",
+    "name": "Water Flosser",
+    "desc": "Water-flossing accessory for cleaning between teeth.",
+    "price": 1450,
+    "img": "images/products/electric-02.jpg",
+    "rating": 4.6
+  },
+  {
+    "id": 27,
+    "category": "Electric",
+    "name": "Electric Toothbrush Heads (3pk)",
+    "desc": "Replacement brush heads for compatible devices.",
+    "price": 550,
+    "img": "images/products/electric-03.jpg",
+    "rating": 4.5
+  },
+  {
+    "id": 28,
+    "category": "Electric",
+    "name": "Sonic Electric Toothbrush",
+    "desc": "High-frequency sonic cleaning technology.",
+    "price": 1500,
+    "img": "images/products/electric-04.jpg",
+    "rating": 4.8
+  },
+  {
+    "id": 29,
+    "category": "Electric",
+    "name": "Electric Tongue Cleaner",
+    "desc": "Efficiently removes bacteria from the tongue.",
+    "price": 800,
+    "img": "images/products/electric-05.jpg",
+    "rating": 4.3
+  },
+  {
+    "id": 30,
+    "category": "Electric",
+    "name": "Portable Water Flosser",
+    "desc": "Compact, rechargeable flosser for travel.",
+    "price": 1350,
+    "img": "images/products/electric-06.jpg",
+    "rating": 4.4
+  },
+  {
+    "id": 31,
+    "category": "Electric",
+    "name": "Kids Electric Toothbrush",
+    "desc": "Gentle electric brushing for children.",
+    "price": 950,
+    "img": "images/products/electric-07.jpg",
+    "rating": 4.6
+  },
+  {
+    "id": 32,
+    "category": "Electric",
+    "name": "Electric Flosser Heads (2pk)",
+    "desc": "Replacement heads for electric water flossers.",
+    "price": 600,
+    "img": "images/products/electric-08.jpg",
+    "rating": 4.2
+  }
+]
